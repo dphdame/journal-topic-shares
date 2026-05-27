@@ -1,0 +1,21 @@
+# Raw and intermediate data — fetched on demand from public APIs
+*.json
+crossref_raw_*
+pubmed_abstracts_*
+semantic_scholar_*.json
+openalex_abstracts.json
+merged_abstracts_*.csv
+size_of_finding_per_article*.csv
+llm_contribution_size_kind*.csv
+*.jsonl
+
+# Python cruft
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# OS
+.DS_Store
+*.log

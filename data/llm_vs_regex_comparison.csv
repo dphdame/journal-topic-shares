@@ -1,0 +1,7 @@
+category,n_regex,n_llm,n_both,n_regex_only,n_llm_only,ratio_llm_to_regex,cohens_kappa,agreement_rate,n_compared
+new_data,32,761,18,14,743,23.781,0.024,0.7317,2821
+new_setting,29,1447,26,3,1421,49.897,0.015,0.4952,2821
+new_method,110,940,98,12,842,8.545,0.126,0.6973,2821
+mechanism,152,867,121,31,746,5.704,0.161,0.7246,2821
+policy_counterfactual,37,294,25,12,269,7.946,0.131,0.9004,2821
+precision_quantification,81,461,16,65,445,5.691,0.011,0.8192,2821

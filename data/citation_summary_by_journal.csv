@@ -1,0 +1,5 @@
+journal_short,n_articles_2015_2025,n_with_citations,pct_citation_coverage,mean_citations,median_citations,pct_nonzero_citations,top1_pct_citation_threshold,n_with_latency_online,pct_latency_online,n_with_latency_print,pct_latency_print
+jhe,1053,1053,100.0,29.03,13,87.8,192,0,0.0,1053,100.0
+he,1643,1643,100.0,15.11,8,85.1,121,1643,100.0,1643,100.0
+ajhe,271,271,100.0,12.44,7,79.0,93,14,5.2,257,94.8
+ijhem,242,242,100.0,8.6,5.0,84.7,60,242,100.0,242,100.0
